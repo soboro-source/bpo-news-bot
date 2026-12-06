@@ -1,5 +1,353 @@
 [
   {
+    "title": "쿠팡이츠, ‘도착보장’ 전국 확대…배달 서비스 신뢰도 높인다 - 매일일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTcUROa2tHT3pkTUFJN2RaM1N3Qjl0NEVqQU9yblN3WkpPM2IwTjVyRjVXd25WNzJTV0RTeHpFMzM1dXRUR1l1em4zNmNDN2ppakREUjFHT2pnLWdybkpFQ25NYzA?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "우리은행, 청소년 도박 막는다…서울시교육청과 예방교육 맞손 - 에너지경제신문",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jZ01rWlZLS0x1Ny1EVFRTYTJpeWtSbjh2ajFuRkI4dTBGQkFsX1Y2MVdMZ2pKcDdMcUpZWGtYRDdsd251WUtzbExfZDdmaFExdWpDZUFfUEg1aU50Z2dhcndGUQ?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "[AI프리뷰] 6일 WKBL 인천 신한은행-삼성생명전, 1순위 신인 가네다 합류한 신한은행 - 뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPZ2J1TDhTRGZtWnJuRHlsZmRRcmN5amJMNEVpVDE4cWg1NGM2VGE5SWlNRDdZMEZaT0lfV0ZLb0tiS24zVmRMZzJxYlJjU3JRdTF5cks2LTctT1Q5?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "\"1분만 늦어도 1천원 보상\"…쿠팡이츠, '도착 보장' 전국 확대 - 매일경제 마켓",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82S1BmSDFRSjhYeFYwZW8wNmlBSUJwWUtTZXRWWU9IMGFYaWRjbUc4THJQSURDREtXQmtkajVHVVdrTW04ZUtpRG9RUFEwSl8zTkE?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "'3점슛 펑펑' 가네다, WKBL 성공적 데뷔…신한은행 선두 수성 - 연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLbWZPa1AtWjlJbWRhdnJEMzNLNkJLXzlaR0dMN3pfNi10OUJDUWg1bnZhQWFBSTRFUTJQb0NCczFzWTRHN052WXU4Z2lUZW9XaWtpVDlLaGJ6RWF5MXhkdNIBYEFVX3lxTFBLbWZPa1AtWjlJbWRhdnJEMzNLNkJLXzlaR0dMN3pfNi10OUJDUWg1bnZhQWFBSTRFUTJQb0NCczFzWTRHN052WXU4Z2lUZW9XaWtpVDlLaGJ6RWF5MXhkdA?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "속초시-신한은행 공공배달앱 '땡겨요' 이용 활성화 협약 - 강원도민일보",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6dWV2ZWZvNHBIYkNaXzMzaFZUcllCcUxRXzZhU0FidTlRMndmckdWTllXcUZBVWRZU0FKVm9URm9fZFRKSDd6OXRfRlZSQWFwcVQtSnVtNFZEaURFUUV0ZnhDWnk0c0U?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "쿠팡 주가 1년 새 40.3% 급락… 1조 2000억 규제 리스크 뚫고 2027년 반등할까 - 글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOUNkV0JqdWg4YnJOb20yMUJibHFtQkpjd1h5UXJJVXZ2czJ5Rmo1RW5Rc3FhZmxmNk0zdWxaM2dHX2NhclVwTGdDeHNKX0VjZ1pXNmlMRDh6eVRodFhDc0RvUF9BR3NMeVZwaG1RRUhfcHJhU3lfcWJTWkQ0X3M5VWF3?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "하나은행, 외국환 지식 경연대회 '외국환 골든벨' 개최 - 전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LLTZ2a1oxZHp5MmE0bTVmUWRYb29ndjc0Znk0RnNCLTlvZlp2YmhtaGkyc2s0UV82OHVkS1FmX1UtTmdaUXNTSDRGRG0?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "하나은행, ‘2026 외국환 골든벨’ 개최…외국환 전문인재 육성 강화 - 베이비타임즈",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TVVVTUlpVbnRJTEZWX3laRGdVOUtmMmt4ck95RFAzT014dTBfTnNwNFhOLW5nZTRWQzdSQjF0Z3MtT2FFNnJMSDBqMlVySGlERTBqSk9NUEhVc05GU2VKdDdKbnFxS2ZMVFFfTw?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "롯데·CJ·쿠팡 입주 물류센터에 몰리는 자금…건설 불황의 역설 - 녹색경제신문",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44VFJjZ2J4WHMtSnVKcW1PdW9QcjdyWjdSdlZQRXFwbmhZNlhkSGJTd0RiYk9PSTRVS1JlWnljVHVYRkRncmZyRlp5bUNzRnF0WDZmWXlVVFpMNGNWTzV4TU5zX1IyOFh5?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "[WKBL 2라운드 리뷰] ‘우리은행에는 무패, 나머지에는 전패’ 하나은행의 극명한 온도 차 - 바스켓코리아",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYb3BCVmx0RXVSMEVzOW5nS2NIM0JSb3FGcDVKWlpwUXdsaU9VZFNXdTdvclh1aHZ4bFdXcHd2aXotTFVwdkU1a0dCeHZiYUE4THRzUzdEMHprYnBoWWdFUEhuWlEyOWtGTzhIT0cxNTBBdDU4eGp3?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "'외환 고수는 누구'…하나은행, 외국환 골든벨 결선 개최 - 머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96VjdKbzNIeEF2WUtnX09XZDhUTDJOcWo0Y183aHF1bHNMRnpCZEJHYmdFWnpKbUFhZkZZYjFMczl5ZFo2WFQxNDcwTXpEWXRYYUYzSC1rSXBRMUp6SjhaYmphYVpGWU9PR21R0gFwQVVfeXFMUEFoQmVHRkhMRmEtdFFNbHY4aEhDXzVxRWxWZHRkVGpjX3dOUVJNZHBfMnlnRDczT2ZNRHRyX2xwV3NrZTZYUmozN01qRFg2NHFadEx6Qk5hbjdEUW9WNGlWSWl5S3lmeWFLRFNRcC1mUw?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "우리은행·서울교육청, 힘 모아 청소년 도박 예방한다 - 연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxNHpnaDR0U0FBQmR4VUt1d3l4eFhJc3BURGtzazBQWnBrdTFibEo0bU5VX2ItbGkxeXI4aHFGYXpNQ2xnT3hCY09rZ3EtcHI4bUk4TEFGM1JMU0RyRjZLM19fMXRCZjg?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "하나은행, 21회째 '외국환 골든벨' 개최…직원 9000여명 참여 - 뉴시안",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2Q2w5dVc0NlQxbnBneGxsVFFQWUxVX2VkbWhydlh4bFc3TDUyT1RCMUQ3cE1mTmpxWV9nYmlSQ2xHVzhVR2VFTHlqczdKbk1KTkozUWx2djg1TXhhTGxkZ3plMzVrckxyaV9hag?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "우리은행, 청소년 도박 예방 위해 학교 현장 지원 - 매일일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQa2pvSVZNbWhHbENKM3ZwV3ZCMmNkXzJ0eV9rT1RHLXJjOGNMSHZiNG5OZWJ5UFJBRGhLTmRQVVJXVVJzcjZsalluYi12V2EzTG9jMlVoV0pTUUJtUWh1OW5Rb1g?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "쿠팡, 경남 산청서 '온동네 케어' 개최…700여명 진료 - 전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kYlFfdzNQU1U2NGVpUGYza0NEYUZYUU5oOXR6VDVRNEN3LWtWU0dPRUhQV3pKMlNVUHlLaVdhU19OSHp4Yk8wVUk0SndPdw?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "신한은행, 동계 청년인턴 60명 채용…외국인 유학생까지 확대 - FETV",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mWWVkYzFDNzN5Mk1HQzBubU1oWExxN0NzR0tqaDN6S0NudkJwSjRCWXowQmFRRDZaMkxFdkExM1RKaGVfazAxMkVqQ09lVXVWQTJ1bEtuUkI4dDRFM1VVZmFjY3poUm55?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "외환 실력 겨룬 은행원들…하나은행 21회째 외국환 골든벨 - 연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OZTNWamJrUWtxQjNRZXNhbDZ4MDdXbl9kaVVTcVl2UWFTZ2VNMGxuRmROcnVDOXQ2YUpCMlcwZGJIc1VrQXY2SnJ5TW5LM0lhZFQ5V0gxWGNyYWN4WmJDbmZZMERiU1k?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "속초시-신한은행 '땡겨요' 활성화 업무협약, 속초사랑상품권 결제 지원 > 뉴스데스크 - MBC 강원영동",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBraWtOaXZranFuVVJ1M2YzUzZxSzlXcXBtMFRjV3J4Q0VZb1VIdm1nTk4tUFFTVzJWRGtxeF80aDdSZjFUR1FfanE5UQ?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "[BK 프리뷰] ‘상위권 싸움’ 신한은행-삼성생명, 놓칠 수 없는 한판 대결 - 바스켓코리아",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pNVNEUEQ0N2NWVjBpd2ZfZklCZTJCZ25teTRyR2V2T2dzcEh3eVZFa3VqMW05VGVKWUxQY1NDLVNkY0hENFlyY21ZZnBXWEIzV0ptOEVxVms2Q0RqYjBIdnlHOHhjMkZ6VU82QWlmRlpNcnJtQ01j?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "징역 2년 구형받은 쿠팡 정종철 대표…인천 화재 45억 지원 발표 두 달여 지연 구의회 질타 - 뉴스필드",
+    "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPN2FUVWZmVHcyNWFWLUNra29BNkhKSW5MS0ZlREk2RS03eUVFcllrN2RscmZGSUlkQTNneWpGcUJ3QWd3SS1HNldISkh4Y1Q3Vno3X2dSU25JWW9SRTRwWjBRbEFYd1p6c0R2Zjkwa3VWcmxOVkc1RXJ3bEpqcXlIQ2hScGVGTVZ2ZWpyRHB6eDluQy1EWERRMkF3VUtxNlRNUjJLVDRCM01xbUdzeU5xU3dncnJkZUtIUjh5bWRXWGZYcldtRjVzMEJEMzB0bDBaTFNQR0d3WnBmLWxSeXVKOGp6YXI3R0FBXzEwQ09fMTR1di1sMEQxMXR2TEtiMlpFZkRMM3l5a29JeWtsSEtzX29kZW84aHFWeno1ZFBjWkphX3RuWmtJR25vbTBRVEVrNWZ1bHdlTU1uUQ?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "[이슈인터뷰]712명 중 5명…우리은행 생산적 금융 '최정예 요원'을 만나다 - 아시아경제",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0SzNIUmtyejFYQk1URUFrV1BqN1lKUUlIYkFma3l2SzJ5cEh1UFUwYjFteGZqMTM5Z0w1emliLTFJc0NZR3pRTXJkSHpXY1VkeExMRnpsWWhvVTVRaWNmcg?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "최저임금도 못 받는 배움터지킴이…그마저 없는 학교 최소 278곳 - 연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44emk5VkppNldRc2Z0bHFtMzVIMVA4U1lrUUJnc2lEb3ZHNHY0Mjd5ekVoY1lQdWdPdnIyTHhKTGtQZlAwT19WMjR6X2NULW05RGM4WWdya2wzS2PSAWBBVV95cUxPc29QeUJ2NmozVkRMekxVX0VRLXk5VExiS2IxQ3VTS3E1aGdWRW9IVkdIT2hKYk9LYXJmaDFCSEc0bEwzVTB3eGhVRVNTSHJBQjhZMXhjLXBTdExBeDQ0azg?oc=5",
+    "category": "4. 관련 법 소식",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "2027년 달라지는 생활경제…최저임금 1만700원·국민연금 보험료율 10% - 영종뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93R2hSX05Xb0VwLUE1UFpnOTVsRlhFNWFkRzBhaEVUWWw0eVI1dFF3Yy1ISXdFRU5EaGJjVGxxZ3Z5YjQtV2tPRE1kZElHZ3VyakYtcjU5R1RXN3M3NUxyZjNSOS1ERmRSQ0Uxag?oc=5",
+    "category": "4. 관련 법 소식",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "최저임금도 못 미치는 배움터지킴이 활동비…278개교는 공백 : 사회 - 재경일보",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PRXZKa1dhbkF2b2psVzVBX2VqQ1RTY3JScUdUSlpiSkNWSXgwaU5VR3ZqWkhHYUlVTkw4VGtEMVYzQlE0Wk5IR2JiMA?oc=5",
+    "category": "4. 관련 법 소식",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "인제군, 재활용품 수거 장려금 실적 10일까지 접수 - 비건뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41Tm5xRzZTQU90cGowMlptLVlsOXZIUnlXU3NCb3R3MF9HNWtiXzJ4WGFNYXh4eHpPRnVjdlpzWnhJWXUyZGhodWRmQV8wdWNZbVE4RG9RbUdidHB4bVFnMUdraHJYZw?oc=5",
+    "category": "5. 지원 정책",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "베트남 장려금 협회, 뛰어난 성과를 거둔 전직 교사에게 장학금 수여 - Laodong.vn",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWkVfVXhneExBNFptOXZ1dkQ5UFMydW94RnNGMDZfTFY2SUtweVIta1Jvb1JFYU5SekFCMkpXMS1YTWdmWjVwSlNBb1p1ZXdJWmlSQ0RLSnRqbkhObkJYbnQ3b1E5SFhkc0otMzZfWE4yRjJmdE0zNUFnTllxakFsSUJvMTFsOG84bTh3YUNxVXlTZXh5U2I5NHBmdWlnbDNwUWpZV2IwQmxQR0prWjA3cHBmdnRFelYwX2hCWEw4TF8yMl9DQVpBYTln?oc=5",
+    "category": "5. 지원 정책",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "[소비트렌드 분석] 트렌드 코리아 2027 키워드 ‘알파쉽(ALPHA SHEEP)’… “가치 알아보는 사람으로” - 위런치",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4TkVhZGlZNDhXbmN1Q1FIbkQzWWNBdXZHMTlpSHhpUkhaVUZlWFJmbi1kQWM0ajJwM0p2U2dibFVDanJZZGZFbE01UWVLQnZLMXhGeDR6cEt4TTdaeURLV3RsSDY?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "에몬스, 2027년 봄 가구 트렌드 '퍼스널 라이프 빗' 제안 - 메트로신문",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5bnVlMm1JNTJDSzFqQVVLdmlxNDVNRjhoTmxkcHRJTi1tOWRJT0N3ZVQtcUpHWlVNRkxLdk9OeDZnMjF6QkI1RmlwUW55OUlqS2doS09WREJ5UzY2eGJCaA?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "日 트렌드 성지 오모테산도에 들어선 더현대…\"서울이 도쿄보다 힙해요\"[르포] - 머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5naUVJbmJSMWFQQXRFV3MyMzhUQ2tyeWhDOTZFMGV4VXlnZ3ZJSFlIRjM1WlgzemI0T2tWSFRxTkxhTC1XY214eFhMLVZteXRVQUlhNVc5aXhNSTlyZm40akpwQUlYYVhxdHfSAW9BVV95cUxQbU85TTc5by1VVFd1S2NWamFrZGY0ZE5jQ1JpTW44MjBQV2QwTjQxZkRabC1WSmEyRlB5ajYwSkpjejc0S2EwMmpubXZ6Q0lqc3lsLXhUM1pqQVRyS21UbEpKN0ZTLU1IX29uUGlLLTg?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "토스트 굽는 영상 1300만뷰 ‘화제’…이삭토스트, 알바생에 500만원 포상 - 경기일보",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WYkFucjVWNERhaDM3RC1IWnc3VGozWndnRXNqZlo1VG1FX0xDekVqaWdqaTV4Y3lRWjYtVnVSa0diWXo3N2NyOXI1azdGcG0tZFFNbTlRdEcyTlE?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "[오늘의 시니어 트렌드 분석] 2026년 12월 6일(일) - 캐어유 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0dFRqSGV1S0E4ZGt2c2VIX3d2YnJNRW5kVjB5dHVaVUk1Um9ya3pSZTNvS19YZnVodUUxNDZOcG43UUdqT3p6b1VZNGFYUld4TFpkQ2Y3cl9Bb1g1V0h2VTBEcnkwRkt0b0tXRERn?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "한국에 푹 빠졌다…\"가격 10배 폭등\" 러시아 MZ 홀린 '핫템' [권용훈의 트렌드워치] - 한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yelNXeTNDN0dBbnQyMGFWVEtxTXh1VjFxSWhFcjBydVBKRVhDYjYyR0tUNGtGRlY5eW5pWlRFNnBRU09uYUhKUzVWckxyZ0U2cWlxN3dNRmFtdw?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "[MZ트렌드] \"호떡보다 붕어빵\"…SNS에 쌓이는 '겨울의 맛' - 청년일보",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FcW15a1VFNVBBNWtsWDZ0VXR5dlgzT0R0Y2JMeUJxT1dka2dob2FPTU9FX3hIbGx5WUV2dS1NSVZVUFNxVTVxT1ZzN1p2S0xvR21tOHVOaUtpeUtURDRkSk53VFJzRnRTamc?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "[HOT 마켓 트렌드] 더본코리아, 'LA에 빽보이피자 푸드트럭 소개'…백종원 “불고기 피자 미국서 통할까?” - 비즈월드",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tNUtYUGU1aDZSWF9aN1k0bG9EdXJjdlhpcE1qeGlsb29UWW5yZXdvYVg1OEJodzFSTHoyM0VldEh5SGNRWmxrZ0dVcUxYRmpaTDc1VGZvMXhVdjU5WDY1NXFHYkt1VDBXU1ZN?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "이민주 소장이 전한 워런 버핏 투자 원칙 화제... \"자녀 미래 위한 장기 자산관리에도 참고해야\" - 베이비뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MdW9xZFdmLTBkOFVCM1IwSVpQdHUzMXRWeUtyckY2RFlHMnhSTF9mc1JFUHRXZ1N3MGwydWdRcS1fQndxMUNGZDAwTVhjRkxTRE5xVW9MUnJoTGFLX3MweTdPY1N5M1dGS0ctdg?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "유지애, 결혼식 비하인드 영상 공개…짧은 소감도 다시 화제 - 스페셜타임스",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkRXJyVlpPVlZlc28xQkxPTk92eTBjck1xaTRmQkQ3Y0ZSQm9lTTN4MElWdUROeW9SZi1fNGY2MzlhWUJsMTNDWkhqVUQtUThpVENBMTlKY1g5VWxOQU80RUpVQUlkdkgtRklFbV9CSjZySUE?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "학벌·연줄, 그걸 어디다 쓰죠? 쿠팡에만 있는 ‘잡레벨’ 실체 - 중앙일보",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtVkZEVm1ZTzdhQ285ejZ1dFBldGFkbWFTY00tYUhMUHp0STNFM01CaXZ2bkR0eGpOWVNGT2lmWFk1emU2UTJEbjliUlhSNlJUUWlLVkpn?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "허예은 16점…KB, 최하위 하나은행 제압하고 4연승(종합) - 연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQQUdvWENwWnlCOFk1QkxpM1UwcnFuN0xsRnh2UHhYcktVX09SR3A5VlNnZzVlOG5hLXdlQ1d5bUpnbWM5TkZhUW5KWTl2eDZVb2IwN2p2MGU2YXM?oc=5",
+    "category": "3. 고객사 동향",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "반차 쓰고 4시간 근무하면 바로 퇴근…근로기준법 12월 10일 시행 - 제민일보",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWZE56dUJ2TFNvcGUzNmxfRXlWeGJldmtQekRscFBPeFVubWQyeDE3cTFWS1FFaEFQNVBjMHZvTkRXNWlhVVhCdWhPQUMtZ2poclRoQ1ZtUzZ6N3V2di00bm04N2hPZw?oc=5",
+    "category": "4. 관련 법 소식",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "가주 최저임금 내년 17.40불로 인상…LA시는 18.42불 유지 - 미주중앙일보",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMXlmSXNjYndSeml3U2Z0ZDU1Tk82TUJmT0tBU2YzSWpYcWpBMUM1M1VvQk1fY1J6QjYxVUppbzdnTzc2a3lkYzVrMG80YTIxcGNObFNCNHVMdHcxajgwd2tB?oc=5",
+    "category": "4. 관련 법 소식",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "자녀장려금 1인당 최대?…근로장려금과 함께 받으려면? - CBC뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QLTgwNTNhQzg4Z0JTR2c2VlJEakFEMTM2b2xTNXpzTnhQVU51Rlh1Z09GU1Frbk42czFPTmd2dWdCRWlIXzBBVVNEVjdGNktiR2dnaFU1Si1rM0FObWJqQUw0VkRDV19k?oc=5",
+    "category": "5. 지원 정책",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "근로장려금소득 구간 따라 늘고 줄고…차이 나는 이유는? - CBC뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QcGZKU0lWVGx2N3dJakVtWFBWdlNtWC0zLV9oQnN4dlppZWRhZVUzYllqM1ZnM0hwSnBqWE8yd0E5cnJudjVGckpzWnNLYmEwNWcyY1VSUXhYaGpUVEZDaVFLRmxfNXlZ?oc=5",
+    "category": "5. 지원 정책",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "육미간격이 좁은 일상식의 시대 : 서울대학교 ‘푸드 트렌드 2027’이 놓친 비자발적 소비 / 김태경 박사 - 축산정보뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00ZUdrTXliQnQzYnFkS25sd01KWHZrc0NiQUxvckFxdDQyUkJrOFl4VkxoeXR1bmRhV1RSVzk1a2hseE5DUVdIZVVZUmR4MlhEcjlMd2kyeWdNMGJmYVM4?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "[AI 이슈트렌드] 북중정상회담·버핏 별세 상위권…젠슨 황 청문회도 주목 - AI타임스",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zT1lWUU5aX19ZbGpuRldmOUZ5VFdqUGktNGk4aFQyLVFwdjNnNFJ6c3A0Ym4yb1pXYVllclg3bWZVMVo0WmFBdWY4c3pwQ1Zia2o0Y29aVDd6Ql92YVhlMkxicHNpcmUzN3c?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "에스파, 화제된 산타복 입고 사랑 가득 인사 “우리가 있어” - 동아일보",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UXzdkUVAtUmVGNkVyY2lTYWg0cWNibkZOTnFRWTljeDAzS2ZuazZXbWQ2WGV2Qm04eURwcjhXT3drcUhneGNqX1dSV3dyc1JqclR2dkF2TGhxRVBwUFJSSlRNQzVYb0NnT2VPV2FSdmJ1eXJibmZDM0x0c3QtUdIBZkFVX3lxTE1yZkM0MThGYXk4NTlmMWVuYnFIalRHbmNpUzVDc1pTWG5kS3hCRDkyTlEtSm1KWkVMMnAwelNLb3A0ekMxeFBDZjFSd3RaWmJ6dktIMnpURnAtS2hmeU80VnFYSEg5UQ?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "화제의 ‘산타 카리나’에 ‘산타 닝닝’ 합류…에스파, 신곡 ‘KISSNTELL’ 챌린지 영상 공개 - 스포츠경향",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzU2dlZmhPLWxFdnE4VEtUYWFaZEpKQjlkR0RBdDAwRE1HTFZEVXpTNUVPQU0tdUdldmdxNVc2VmNCNFV1YjA1a0xsdVczVDdOdFRyQmRSZ0ZtUUJqSUHSAWNBVV95cUxObDY0Tnl3bVd6MzV6UU40aWhGLXZRRnAtOGI5al93ckJDVEZWaGc2NjZzUVN5TEgtbjJoV09xSkxSSHhKc2I3eklIcjlKSnAta1lxM2RPanZOZ3psX3U0cWRleVk?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "특별한 날에만 꺼내 마셨는데…요즘 한국인 푹 빠진 술 [권용훈의 트렌드워치] - 한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LNWZxb19OVGU3RDJkZW9TNmlsanNSRGRDNVdwNy1IU3RJQWtxYlVULTAzZkNpc2lzcDNEZWFwdVQ3bFVZajU2S0ZybVBJaDI4TURvU2JQMndjQQ?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "이민주 소장, '버핏 인터뷰한 기자가 잊지 못하는 것' 화제.. 단 하루만에 조회수 26만회 - 더밸류뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHbTdyREVxb0xIVkowemFlZS1IMHlzNUlVVzMxTW1URFFVQUZFNEIyZ2RzMkdpeDZGWXhKTjJSUkdvNUROalF6RXpMZG9waXRCMlhKdw?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "“당신 글은 촌스럽다”는 혹평 딛고 벼려낸 문장 수업...대학교재로 안성맞춤인 ‘글쓰기, 처음부터’ 화제 - 교수신문",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TQTVRTWZGaTNDSnFGeWc2cUpnMk5UckU0ZGN2RGQ3U3ZnMXBvRi1hUnNZWm1zcktBc1U3WUJ5eElFRm1LZEJ1NWgtd0J2dzdjYnZlaDVrNnBMYjhsRHJmel84ejZNenc?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "대만 진출 메디큐브가 미용기기 화제성 선두에 오른 과정 - 마케팅 - 정보공유 - 아이보스",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRa0Y4TkpmZHI3UE1UVjRCaGFCOEJvN3pFdHhhQnh0azdzc2pRd2FyWGJyM0paRlVBM3BNUEhQQ1dLQzZUSHhKNE5oNEdmZUE?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "화제성 7위의 ‘라이어’가 1위가 될 수도 있었다? - 미디어오늘",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iZ1NkQ2F3S29RVjZqOHRWOGpwdTZBSDVvWG9POU5YZkZQQXBPX29ZandrN1ZBd3ZuUFJXc3ByN3l2Rjl2X045WlpHWnljWDhncXl5enc2TER3WERoUUlsTnhoV3R3bjhIbEFJUUJuQmk?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "조희대 헌법 넥타이 화제…숨은 제작자 정체는? - 내외일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNRU5PMkN3QTR2U1d3VmdoZFVxSXJIcG96RmVGRzdfYk1aQnZPamJJU1ZzdXFuZm5uTk1zRjhYYVBycGZ6SnE5dmhxTzN5V0o5enlmdjhiZ2hWX2t6V2F1V1VXVVpLZXhuT1d6Q0hFVQ?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "에이티즈 산·최예나, 글로벌 트렌드 이끌었다..핫 트렌드 영예 [AAA 2026] - 스타뉴스",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jRjdQclBqc1c4VjQteXVuNG1fWHl1MzAzZlJSNE1XYjRtRlJvamxiSFFXdHl5eGg0YjNaelJreTY2UWtrVXRSWWxweEpua2RDRTg5U2ZOUWZadVN3MzZic1hjek13b1FPWEM5emdZYnQ4RUk?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "'당장 체포하겠어' 한 달도 안 돼 또 화제…日 미녀 테니스 선수, 코트 밖에서 더 뜨겁다 \"무명들의 반전 생존법\" 호평 - SPOTV NEWS",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52aG8ybmo5bDdmNVVuaHpndklseGsyaU9mN0VlRjNMOGVrRTB6RFZnU0lzUXJ2eEZldzNTT3h5RzdBbTgtYzdlMW9jLUJSYWlsSlliQnl2RzhIQmI4a21uV3B3WE5JZ2xLVmlicXRWSlA?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "'결혼 13년차' 백지영·정석원 부부, 거침없는 애정 표현 화제…인천공항서 재회 입맞춤 - 스페셜타임스",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rQUVuakRGZHpLc3JFUko0YXhOeTQ5N0R5clpabGpUV3AzWS00VXZINExQNFdXQnRJVVdjUG1pYXlDNXRJX0l4WFQ1NGJxV2RYblBkNVZGb3U2R0RyeG1wMG4ta2ZHMHhVdEUzNFdrdVdCdWc?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "[AGF 2026] '사진은 금지' 킨텍스 화제의 중심, '메이크 드라마' 비밀의 방 - 플레이포럼",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uUWZXLXF4cDE0UUE3N0VPbjdTUDdKM3gxendqM1VEZG5tTzYyUXNEcUppUUltM2Joem93QWJGLXBNdm41LXlhRHhidHpyVjhlcVlvdm5JejhvRmdEOG9ubjU5TGpXVEQ2anRzWQ?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "에스파, 화제였던 산타 의상 재등장…\"곁에 있습니다\" 훈훈한 안부 - 스페셜타임스",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lbE42ZjMwNXBTM3p3bi1nVzN1OXE5T2pzbmxCdW9NS2lzd1NuOVBhOC1OLXBfUVk2VVJZZG42WXFFMTRVS0h0ckYwbU5yTHlqa1hROVhCSThaZmg1d2JnM0JKMEltam1jcERISlFTaE1XdEU?oc=5",
+    "category": "6. 기타 소식",
+    "date": "2026-12-05"
+  },
+  {
     "title": "[이슈 진단] 더존비즈온·메타엠 이어 누적 고객사 400곳 이상 스펙트라 해킹...네이트 유출 정황, 추가 피해 기업 확산 우려 - 데일리시큐",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Lb1VrTWdxZE9scVViWFdlclhGN1NKejNiV3BldEd2YUd5QzdSUVg5TkxyeDN1WXZJdW5jd1pGU090Rl9iUWYtMmxSNi1hb0hLcnJSY1FVbGZhaDJWV0NwcTVDcTRyUl9JYXM4bg?oc=5",
     "category": "2. 경쟁사 동향",
@@ -156,12 +504,6 @@
     "date": "2026-12-05"
   },
   {
-    "title": "[오늘의 시니어 트렌드 분석] 2026년 12월 5일(토) - 캐어유 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUVRlb25xVndLRndtWTljY0NERDh6YU5KeHNYOThZZDJEaGZ1RzQ5Uk11TUhOM2kxMTBoMDJFWDQtWFlFTG1mNDVBd2hHMnFxQ2EyX1dxcTZWRjNIZmZMUExiM24zekJPQ1NCMVhR?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-05"
-  },
-  {
     "title": "​​​​​​​[WEEKLY BOOK PICK] AI가 뒤흔든 부의 지도.. 『머니 트렌드 2027』이 말하는 생존 전략 - 데일리25",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkZ2tuMHpUYVZWZEZCM2w5RHhuQURvekJVNnA0S045ZGRoVnBjNFlpNEppUGNOUWpFYllRV2tjUUIyUVo1OWNIeWlDSW1ZOWdvNmZ1Z25pbFBsYjdPdk1Ma284TG9HbmxWLTlCMQ?oc=5",
     "category": "6. 기타 소식",
@@ -312,12 +654,6 @@
     "date": "2026-12-04"
   },
   {
-    "title": "에몬스, 2027년 봄·여름 시즌 디자인 트렌드 발표...‘퍼스널 라이프 핏’ 제안 - 중부일보",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RU2RTSGFacGN4aTdDUXAwYmE1LW0wRnFwaV92LUh3SVA2NmE0NndwMlMtMmVFOGNaX0xxR2FsS3NFWDNsLUFkdWdMa2p4ZjFoRzV2NGgxSVk1emtLQmlpV1phRkZXQWo2dnJQTlV1cw?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-04"
-  },
-  {
     "title": "[호텔·리조트 트렌드] 코트야드 바이 메리어트 세종, 겨울 객실 최대 25% 할인 프로모션 外 - 베이비뉴스",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hV3dQYXhhLVRkZHFEa1JlMkd6R0l6ZVJ4UmY5dkpJSnZHVVkxMzFVbTFWR1Y2S050OWNzV0NRdzhiUHBVTVcyNVRYcXJTZ0FEc1pzMGhuTV9adzkxaGN4a0pfeWZ2V2l3ajlUQQ?oc=5",
     "category": "6. 기타 소식",
@@ -428,12 +764,6 @@
   {
     "title": "우리은행, 신보중앙회와 소상공인에 430억원 금융지원 - 연합뉴스",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VU1RLMnJmdTBMbjdwbk5ud1BZM1dkYTFjeDB1UW9aOEI1cUxjMmVYMUl3eVlneWFodFRSQXJORGZlMTd0RUxWRC1UdUl0dU8yaTRUWGtIOXFmM3otTXYyUNIBYEFVX3lxTE1VU1RLMnJmdTBMbjdwbk5ud1BZM1dkYTFjeDB1UW9aOEI1cUxjMmVYMUl3eVlneWFodFRSQXJORGZlMTd0RUxWRC1UdUl0dU8yaTRUWGtIOXFmM3otTXYyUA?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-04"
-  },
-  {
-    "title": "신한은행, 동계 청년인턴 60명 채용…외국인 유학생까지 확대 - 뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DLVo2NEQ1NzRRbWxwZ01pRUhqajhKX0lUckFrMzdOSjJrTS1Ld29CUDBXMUplSnhUOGRuby1oNmp4S0dsQXBKb3lOVjcxS0ptQmlYd1VMWWNUWWNx?oc=5",
     "category": "3. 고객사 동향",
     "date": "2026-12-04"
   },
@@ -958,425 +1288,5 @@
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nWWx0eFYwbHJWNTB0eE1GZW16dnEzOFdoWjZmdGxfZzJfSlR1TXhraXRlLUI1V01GZno3aWVmNVVYOEhNU3BON1YxOTVKZllNTnRsR2Ytaw?oc=5",
     "category": "6. 기타 소식",
     "date": "2026-12-03"
-  },
-  {
-    "title": "메타엠 해킹으로 삼성화재도 피해…금융권 확산 우려 - KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MU2JTZW1KRTdueGgyNFV6MFVGU05JcFVXdFNzc3k2YkRGVU42dHplSVFJZ1JSWjl3Q1lIamF5SXFmM2Uyb0xZNm5yaTBHdkVCMk12aWFkOFFVVi11ZkZqMXVIZDVMUQ?oc=5",
-    "category": "2. 경쟁사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "메타엠 해킹 여파…삼성화재 고객 전화번호 18건 유출 - 아시아투데이",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YMkMtaW4wd3J4TkROX19MNDdaRG43QTRuVXdaTTFfNHpMNDhOd1RHYnN5QkZJaFB1c0gwakRsbjZTQ3RyQXRNUklTVFN0MVQ4bXVPQTJmUHpvejVHN0RaZjhZUmxnbmprZTVHQmZ3?oc=5",
-    "category": "2. 경쟁사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "메타엠 해킹에 금융·항공·교육·유통업계 피해 확산…콜센터 위탁 보안관리 도마 위 - 데일리시큐",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTUkJ3QndkQ2VqTlNEWWdZU3RKcUVMUzhTRXZPZDFNYXk2alpxNmlyaERRZU1vRHZON2sxNzAwaEV5MXktYTN4ZThHTkVhODc2c0J6Q3VNcjAzaENDOEhSVFYzN3pQQ0lESnN0QQ?oc=5",
-    "category": "2. 경쟁사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "삼성화재 위탁업체서 고객정보 유출 확인… 추가 피해 여부 점검 - 한국보험신문",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoTFpYRDR4a0JEWUlrMmoxSDBoZ0xkakNhSlExSFVUa2JieVBlM1hhelpTbHNISWNzRUQ5VExoVEhMZUo3bjJsNkFzM1RWX2xGV1hzNXBrVzdFeC1Lbmp1ZjdwdDFiNmNJTzRz0gFvQVVfeXFMTTgxc21pMzB2Vk5aT3ZleDFRblJ3TmRiR0M5NjQ0dF9IN1hITEJXRThKZTJMSmV2dVBZbVNlc1VlVFpXWkFJcFNMb2ttRTZiVTRIVU5WOTZJa29aRHJXdi1HZ25YZlN3d042UEZCYnJJ?oc=5",
-    "category": "2. 경쟁사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "삼성화재, 위탁업체 해킹에 고객정보 유출…“관리·감독 강화” - 뉴시안",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wdWI5NzhkaEZ5b0hQXzQxQ2xtYzJWUVBWZ0NUVDgyMnROV0o3VGNxdUFxNUI4cUNVN1Y3MlNyX2pSdlMzRngzQWVVS2ZsRDJ5LUhKWVhUa29mN3pwVU5hdDVFM216Vk14RHJVSw?oc=5",
-    "category": "2. 경쟁사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "삼성화재 고객정보 유출…외주업체가 보안 사각지대 - 뉴스웍스",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uUEw3cFZzdVFxVHpPbXhfM2pjQXVPRUxxRkJSc3RUOU1Hb0hMYkdldnl4bmVFWXJUcnp4bTdoMnJKVFNMQ2w1YWZHcHFOLWdMRG8zWTdBT19VYldUSk9Wc3gyM09XM1lNS2VLUHdnVdIBc0FVX3lxTE1hbGkwZm1XYkZzY1c4WUhtNjdZQW5KRk9rcTVMX0M0b2JBd21JV1BrMENXdXRBeGdXZDREYjRHbmtJRzFzX3NteTNiYmpBeVJ4Q3BRR1MxTXh3TUtHM0FFWFlXV09hS1NyQTdXU25HWHJRSTQ?oc=5",
-    "category": "2. 경쟁사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "삼성화재, 고객 정보 18건 유출...위탁 업체 해킹 피해 - 뉴스로드",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0NGV3eTg3QlhUbFpTSzkzbkxLOU1uTUEzX25QNjY4UzFCMnZuSHRHNnNyb0ZDWkZLemhuSGw0cjNUYm1BekZBNTFOMWxCcHVSUGY0QVNESTJUcnRkVl9EdUNIOWdwenB6a0000gFvQVVfeXFMTWpSYUtqRlZKdmlkUk9pT280T2xrai1mZ1ZzQlNWejE5bjZMWlpZUFU1R2NiTUZvalJKd3Jlb1hOMkEzdTFDTkJtbGlONnNzT0hoemZkZjdVMW14cnVqeVF4dnk3d3dWa0R5ek5fejBZ?oc=5",
-    "category": "2. 경쟁사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "코레일, KTCS-2 차상신호장치 개조 입찰 추진, 2306억원 규모 - Traders Union",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1RKSHQ1eWlsRFJXZGFFUzVfNzlPZ25NbWl4eHo2ZGpxVnV3ZEF2QmhjT1pVRHdWRHNMYmVDVTUtNG5tX2xLemFsYjJ6TFVSV0ppX2NlX2MxbFVvSFdLZlhKV2tHRGc0bFNRNHBydXdRRHR6NWxUYi1KSUtwc21RY215WWR3SGtqSFdBczllVWNVQQ?oc=5",
-    "category": "2. 경쟁사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "코인원 이어 삼성화재 고객정보도 유출…메타엠 초기 통보 뒤집혀 - 스포츠한국",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWS29MR1NjVmwxZEIzbXlBeVBiTnZxeFItS1NRT3VESkFWMndrdWZOWkprLUtYRm1GdmR5ZkdKajZjdnFFMnN2MWZJbHgtYkVUdnY4X1pndXhyTXc5MC1tYlNPdS16eTlsYUFVN2xVQU3SAXRBVV95cUxNemhHUU9pWVd1TUp2RnFHdm0tREdSRDdDNHpzTllZRy1JUVlBbmJuX25XNXNYQ3BBZktKbm9ZSDM1VV9uVjZTckY1NnkxcGxrTEhobUdTMGtTNWtjRURCUml4S2x6dUJ4cm5LWmJXdGlNOW5YTA?oc=5",
-    "category": "2. 경쟁사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "여자농구 BNK, 하나은행 꺾고 시즌 첫 연승 신고…이소희 23점 - 연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DWWhZdXVDRk93NlljdmxlQkdMQ2plUDhqcWE1QWR2Vy1aVDNmVGdxcEc2RTc2dmc0aWROdzFoOHhvTVF0MHp1X3VnZThlTUo3RjVGdVNmeGpDVWfSAWBBVV95cUxOcmExOWxDdFloWVhveE5scGRWOU1BSEpnaHFleDNSZGkwSGZKNHdBUDB0OUJMU0d0QngteUxNRmdibEg0bEFMRE13eGQ3azBZWHNqT3JxRldyMXlKX2lYOVo?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "쿠팡이츠, 모던하우스 입점…생활용품 3000여개 판매 - 전자신문",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Kc3ZHNkpQUEtvamx1cXVmUlFqVkxWdDZyU0FfSmxBV3BrZHFjMzJwbEVYTnQ2Y010WV8zZlV4a3p1RF9pdTN1MzJXb1liZw?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[AI상보] '이소희·데 헤수스 42점 합작' BNK, 하나은행 꺾고 시즌 첫 연승 - 뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iU3lNTlRBN1A3WkhRZGhpVjVZbnVocmUtanNUTk9NdzNoNHhaZW9BX0RqS0xGdk9TUDdCR2tlR252VG9fdmFmbmZKNlU3aXN5c1Y3dms2TFIzc0tY?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "TFT Ionic Spark 데뷔 기념, RP 충전 할인 이벤트! - Teamfight Tactics",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcTlleDIwN21mcTNMYzJpUVk2SS1WOUYteFJEZ0NFVXBZX2daSXQ5X1BQckRxTzIxZVl2dG02Y0VJNWZldDBRQm50aGpFRmNKaGF5bDdhd0o1eTNtV1cxVjZZOVlGQWh6ZDhSc0RoV0RPZGI0Xy1LbkNKZ29hWTRRdXhBS3JGU1JiOHpmUkx6eFdsNTFuMm5NYk1fWHd3Rmt6enViQ0JIRmZCZw?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[금융街] KB국민은행·하나은행·신한은행·BNK부산은행 - 경인방송 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TQmtnVGJ6RWVIM1N6M25jOXoxcUNsdUktY21KR19vQV8yemNQOTlCbzNPOXo1U0s4Mnd4LVNqTVRXd0dIWXdsaC01bG9DT0JBYXRhdzVXUXRtLTJuU3Z5WTl2TmTSAWhBVV95cUxQR1RHdVYwUXpLeHFnX3JLdy1yaVBjN1RvRFplQjQ2cHo3UGpYTGlEakRtX2Q5UnBXdXdrZGVDdXJTYTEtd0VPMGRJT0JCcmdXRFptS2MtdnhLdEdQWWZHa0czUG1TdnFiTg?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "신한은행, AI 음성봇으로 퇴직연금 상품 변경 상담 - Chosunbiz",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX0VEYm8yT01pWTA4bl9jMk1LcWdfb0x4SWwySnhTdFBoY0RwbUJ2dldIaDdiaGd6TDF3dFp1cUZQaUdQZ2ZXVkozRmoyamRGWVc3S2VMYWN5Xzl0OXdsaFBYc25pVzNXQk44Ry12b0l5STJWTE4tT1gzNEFQbkhPYtIBlAFBVV95cUxNUmd6WWttRXNOR0FYLVJUeTYtWkZRY1Y1TFZ4emk0bDBpSnVpVkgyclMtTTEtLXhYTEZtbUFIZmUzMFd2NFM5NEZ1SXpva1VMbS1NdUItdkQ5eUN1Mkh2cVFpLVp0MnBmYWpjcGFYekNld21iQlJ0MHJLSVlNMHM4THlhMlVhWVp4enQyOEVDNWxXQUdK?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "쿠팡이츠 ‘장보기·쇼핑’에 모던하우스 입점…전국 60여개 매장 확대 - 경기신문",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zenE3eFRKMDRsa2lYTEZGcmc5V2tQYVNSVWExenBpaGRtbEc0RVRpS0tvc0RLemRmcklKdS1MWTJVbmF5ZWp4cExldUtJZnE2eEhsWWJNRFE1UU5OWWRobE1R?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "우리은행, K-택소노미 녹색여신 공급액 2조 돌파 - FETV",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zZTliRWdrNTdVRFdaa2RIbVNndk93ZEpycGNaVlhqRVNvSDREQnQ5THpxVGV0Nndpcmt4YUJIYUlCRUFCSHFPVGxMN0czMjJaUDNsQkN2WkhUdVVwMFJJTS0yQWlMVDhf?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "KB국민은행, 금융결제원 등 17개 기관과 'AI 에이전트 결제' 업무협약 - 뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pTEpUVnpHSmZNcV9RYzQ0eHJkZnJkMHZwbWxCc0FQdjVVSkJ5OS1ndGNRWnVZeFhVS0s3NUhGcUZrUDlHelFzeHJ6WFRYV3BQOE1XTTd1ZzBrQ3dL?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[KB국민은행] ②금감원 처분·보안 참사에도 송파구 금고서 우리은행에 '40.2점 압승'…특혜 의혹 확산 - 경기신문",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQeVh1aS05YXN5WW1aeU1qeXFkR29vZHNNVTM3eTc2ZXJxb1ppTHk0N1licWJvS253TjFnTDlRbGgzb19PeV9Yd2piMGJvTFpjNmNqSVVnZElRWjlnNzl1MFNR?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "KB국민은행, 불법사금융 예방 캠페인 '빚길조심'으로 대한민국광고대상 은상 - 뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yeURIbzJHZ2txS3pKNFRqSXd0UF9iMk5Rd0dhOGJqbjR4dmZfQkUwSHY1NFB1T05NN1lFRGxueFhxT19HRDRHX1VuMnFFUEJVOGZjbmhROTVicXNp?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "하나은행, 퇴직연금 평가 4년 연속 은행권 우수 - 뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qNlNPN2oxVnA4WnZ0RXQ3dTRoaWhFM2JOV1RUdXFlQUhEU3gtc1dDb0F6cWpRNG1POV9pQTJMRDFJc0c1QTlEX1FCaHBkbmFaRjdOV18tUWtJcHB2?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[AI그래픽] 2일 WKBL 하나은행-BNK전 기록, BNK 스틸 8개 우위 - 뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yT05UT1VHVmtvcjJaYlZUc3JEbXd5czBLajRza29zeWRlTFU4Y291bDl5WWlsNkkwZkcwX1paWk1udFdhdS1rRXROWk1yaUFoenF3OGZ0c25GWktX?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "신한은행, 시니어 대상 '신한 학이재 AI 이음 페스티벌' 개최 - 뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xSlRLMGF2X0VaRkI2d2FFNjJMbWZRUmxDZ1UtVHEwbS1vRVQtOTJBMG5zbHh5VXJfYVNJUndxQjdPXy1zWGV4b3p2TE5sQ09tNmk5RDhjbGhjbjZm?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "하나은행 차기 행장에 강성묵 부회장·하나카드 대표에 오정택 부사장 내정 - 경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4weUJyNkdQNmttNlBoSTlnT0VaZW9nM09xbXVGMUJtbEdTcnVUODJzVV9sai1EeWNOckF3cUJneC0xUHBnMjZQVmhUeS1TcU1pOHA2RXpMM3VoUdIBX0FVX3lxTE00eXdLNUVwYzJhM1BkVDZGQUVNaHpnR1JtS1VlYlRPZk1yTFFDY2ZxYl84MXBYUXQtQWFGTV9WbEdiOGJFc1h2eHdtb1N6cGdSVHBzaU84bFhwYVVoMWpz?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "AI 쇼핑이 흔드는 유통 질서…쿠팡은 차단, 신세계·롯데는 개방 - 뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85eWNFcUxlRVNzVEJEMF8yRlhYQV94ZEpQTy1COTd4QVhuUmNqV3g2QXEwZXFKZ0UwTUZONEhiQTg3S3dHaDN1RTJ5VTMzbC1lVTF0dUxwdjloU1RJ?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "차기 하나카드 대표에 오정택 하나은행 부행장 - 뉴스토마토",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SY0RyV3ZwbEVzT0JhTzhHa0lwcWhxRnU3czgxSm5ISTN0RzFPWTV1UGU3aVRTdkd6bzFHWXdWX21nRXE2M2Z2TE81TnFkSTRyc1NObG9ib2FyaTBvLXVFLQ?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "3755만명 개인정보 털린 쿠팡, 보안인증 박탈되나…9일 청문 - 지디넷코리아",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wclk1RUhhTkhsTEM2aHoxNU1pdG1NQVVqd3d5WnkzWkJ1YU1VLWJzVDRKY2pBcE9URHp5dWxVTG5hb2dJUV83RzdoN2dHSG9tSVM5dUdR?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "카카오페이, 금융결제원 주관 ‘AI 에이전트 결제’ 공동실증 참여 - 문화일보",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3cFlDZGVtMHoxR3YzbWwzVFhhM1BuY3dHOHF0ZDhjSG5MVWdLZjZ2UG50ZktZd19XMjMtSUNPbG9HOHJJR0RwLVJBZVpjampH?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "하나금융, 하나은행·하나카드 수장 교체…7개 관계사 CEO 재신임 - 디지털투데이",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51bXRvWmo3XzBuQXk5OEZ5cm1QSVFpVFhvdGtyMEdGeHpNNkkybllIM0NQcGJyUEZBbVZMVERablU3QXF0UkQwVWxObXVpbkozaEFZRGNyT2g0SEM2b29nUTNPclRabDVNc3R1amJuaE41RmM?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[현장인터뷰] 이상범 하나은행 감독, \"마지막 집중력이 아쉬웠다\" - 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0xLSWt0NGNucEdFbmRScHdEV3FMUW1POFNlc0c3THFJUmhLYnJhUnVsV0ZiT2tDWldwWmRJWWhsZWJWYmtTNHRnLU5MSktBZG00RVdQQzNXU1V4THBldGpNdnpjQWlWcDRWQW1fUzJrR3NmM3pyT3I0ZHl1c0ctcmE4VzY4UQ?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "경찰, '국회 청문회 위증' 의혹 관련 전 쿠팡 임원 참고인 조사 - MBC 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PY2RsRTBCbl9vX0FUdWJvUEhuM3RlN2hqR2tpdkpER011OUlPQjRxbVd6ZlE1aGhyWFc0cXFlYkV0dXVnV0lxREhzY05hUVdyaWJVNEhLS0pnWmxOYUtWZnZlejNURDduaHpKa1R4UkoxRkR4ZE8w0gF3QVVfeXFMUHlZZXVzT0UwVldSY21nUndPVkwzMVBSbjB0MFpjMmJ2TGRfQ1k1akc4TzdQeDRTSHlhbHJKYU1QR2JpazJYQ1BaSUVQYXFINlp3ZXNKMkltSnJPTkJPazBnR1M3QnlYZ3dFZ1B0bnBSOXBjamdCcGs?oc=5",
-    "category": "3. 고객사 동향",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "최저임금 사각지대 놓인 편의점 알바…시급 제대로 받지 못하는 청년들 - 경기신문",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53RE16dkhVdURhZndLaEx4U051MGxnb2JPaUFjN2NlOHQxU25CVENSUk5vVnNQRDhITHkxN0Nidkp4TmRrUVVvbDhuRXZ0cXZiNG1uczZUaTRsZWJMcVY4V01R?oc=5",
-    "category": "4. 관련 법 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[현장] '무늬만 프리랜서' 32명 집단진정 '근로기준법 적용하라' - 세이프타임즈",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwYVNWOUFyQlIzcjRhcTFFNWQ1azFyUVZJektienFBc2lMWmNIN1NJNU9vbGJiRGU2UzVkYnhHTWxFdTd0T0tCVUEtTlhVdnVBNVJwclgtVkt5STJyVDl3T09OdDZ5M1RxMEtJQU9WONIBc0FVX3lxTE9QSXZlUnpmcGhmSl9yaFJwTjZIZm9KdGU5Q1JPVWwyN2QteUlXb1BVcFE2WVByT3hhN0VyM0dVSFFNZTVFSEdSNzRCaFV4NUhiMkt2d290R0RTUWliU2t1NjBxaFNyOTIyNURWeW5Rck5tSXM?oc=5",
-    "category": "4. 관련 법 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "근로기준법 임금지급 원칙 4대 원칙과 확인 사항 필수 - 스페셜타임스",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYUWdQanh5VjlYVTNwWlp3RnpKLVpyM1g3bzF1M290SGdNbXlRVzZTVndUMWRIR2xfejAxVkFuV0JFVTJEUXA0TWV1YlV5ZDMxcGRjb3l3UHkyUEtRYnZSaWFYdmNkSTQ3RS1iXy1MQ0hRVEE?oc=5",
-    "category": "4. 관련 법 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "2027년 1월 1일부터 꽝응아이 지역 최저 임금 - Laodong.vn",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc204dm1wOGJwU0g5S21jMXJzUmJ0UDF1TGduSFZ6M3RQdnU0SF9KV3VfMVNYQzliODh4cFJBdmk5MFo5MVU4NmNPMjZZNGxHSkRUSlpCcFByQ01jb3hjaEsxNFZDZ3NVYU84d1JZYThoTXpBUTRrTzh1b2x4bm44bzQxLXZXUTVtRVdCUGpWTjVwVXM?oc=5",
-    "category": "4. 관련 법 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "하중환 운영위원장, 지방투자촉진보조금 지역구분 지원 개편 건의 - 세명일보",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Fek5UNENULVRGYmw0NmFPSlcyZFBNbmF2cy0xTkR2YW5kOVdsNUxEU0NDZHlKVWFjaEEwMXFXUUM1LUVlVDdQOENaRmE5N3R2bEJmanRKZEV5RnZEbDgtc2ZoTFdCUjFsUnA4YmpCMjI?oc=5",
-    "category": "5. 지원 정책",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "청년창업농장학금 1학기 740명 선발…등록금 전액·장려금 250만 원 지원 - 한국영농신문",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FVDhGWGt1X3dfM0J0anNsc2JzcnkyYXdnZEdUczBmbjY0VlJCbnJZNWFTaVowa1I4NmxPOUtGUWJpMnpkOS1tcVV0TS1GYkRRTlRwQTdOMGRVVEt0YmJuLU1aSmtOczFpd1R1VDh3?oc=5",
-    "category": "5. 지원 정책",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "오산시, 첫째아 출산장려금 100만원·둘째아 200만원 인상… 생애주기별 가족·보육 복지 강화 - 대한경제",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlUTh4a2dwZWM2alZ3YWVFZVhwcjduLWQ3NDhjS0pqb3o1WW9Bakl0UWJWMDI0bVVQcTg5Q2NHNm0xZXJtZ2dINEZTQjFOQ2h2N0FnTVdyNlBGam1YbmVnRDhDbnhLTHkwMVV6SEFpMl9BbU0?oc=5",
-    "category": "5. 지원 정책",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[단독][2027대입잣대] '관심 높아진 지거국' 학업장려금 충남대 학기당 750만원 '최대'.. 경북대 경상국립대 순 - 베리타스알파",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yVnNrVVQwNHZxTVhyNUxJXzY2MzRjSnIyVkpaQTZCWWhldjdMa1JkaDFITE1ucHhQSXVEbGF4dzZGLXlOTTFDSG9tMGhBcDlUWUlGWVNGMGxpN2tSSlVnVnNqaS1icm50VTRwSQ?oc=5",
-    "category": "5. 지원 정책",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "대구시, 청년친화 중견기업 인증제…AX·공공인턴도 강화 - 뉴시스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04bGlYeXd4QzV2emhLS3dUakRScHVLUlAzVW1uN1NacVVfTzc1QUZSVlgzOXpzNnplT3l2MmpBeGp1MzlBOE5tbTV0NFFIVXRrWmR2MmdRRU10bnVLYU5VNtIBeEFVX3lxTE5OS2JvYUhKdkxMUGxJLTBjNEsyWWFrdTBEZlVlYVVZZ052T3J1MjMyWWZOZmtQNmhXXzg3a3U3MlhmV3ZYQmFLSWNHLTJ6MGo5TXVTclR1QzJTVzVROGNPM1NDM2docUFFNkNvN1RFazVqZjI0RG43RA?oc=5",
-    "category": "5. 지원 정책",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "동해시의회 예결위, 2027년도 예산안 심사…출산장려금 감액·인구정책 실효성 도마 - 아주경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92bGw1MktLeDlDM0ZxQTJQdjc4TnJhclZnRGdNckZETmVXWlpsSVFBMjJqS1lBckVxWUFWYWllcU5YNGJMOHBHOGZzYXZERFpGWjVNc1lBckpkZ9IBWEFVX3lxTE9lbkpMcHEtdzhKdHdkYVg1djJYYmRUMEV1emhzbG1WQ1E1aW1nWVBZUnlUNTZVdl9mU0xVSkVMN094R3BZcDBMZWRYMXQyX1cycXFIdUh3aTk?oc=5",
-    "category": "5. 지원 정책",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "\"출산장려금까지 줄여서 되겠나\"…동해시의회, 인구위기 대응책 집중 점검 - http://www.reporternside.com/",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPRDFCYWNiTi1PSlRzUW1uSFpKazFOYlNFdFZ3OEdDTDRodmtaVkQ3X09ydVNLNWdNeEZZclRvMHpkNUVPUTY5QzZveFl4NjZxZjZwZ2xFS3BVWG9VV3RHLTkzM0dkVWYtZ1NNd3UtMHlUdw?oc=5",
-    "category": "5. 지원 정책",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "근로장려금 12월 17일 지급 예정…상반기분 최대 115만원, 확인 방법은? - CBC뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yWXpOQ2FRa21pR0U3RDF1TGc3QjBnSkhiNnNJcnhqeElLNlRtbFpaZlJIOGlBdmlyNEhHRF84V1dNOHE4SHFaYzF3Z29SVXMzSWt5bEZVOGs1ck1Yb0hJcHlUbTNMbXRz?oc=5",
-    "category": "5. 지원 정책",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "대전시 정리추경 8조125억…무궤도 트램 54억 깎고 결혼장려금 103억 늘려 - 더퍼블릭",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42Ml9TYVRmUmQ4dExpck1hamlraXdacHlESDBsZXVKYXdpTGJudlFndW4zQkVOLUdMbGNRMnFYWlVoUkQyelgyMksxb29LcWNMd21YQWJJc1dFM0ZlN0dQMXBSVkJZcGxfVG840gFvQVVfeXFMT2NQNDVQMEZxa19reWtrb1JmZE16UW9BSG9Ed3JZc2pjaWEyZlAtdXpRbktSQ3ZLdGVwUTFQQjk1YVZaZ3B6TEtqTUZlazVwSmxKcG53U0V4eWRBY29GeG9oODFEbXIxOE9lXzFFNWt3?oc=5",
-    "category": "5. 지원 정책",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[테크스냅] 정부, AI 메가트렌드 컨퍼런스…정책연구 성과 공개 - 연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oU2V1WldZSTFIbjZ6YlNDVzJ5anNQRG04eTl0M0gzZFo0UU00Ml9PV3REdWEwZW94amlsdTUxM1lmemxXQnBBbkdyWkhCZWI1dDBKUXNtVE0xbDhpTUlqRdIBYEFVX3lxTE9oU2V1WldZSTFIbjZ6YlNDVzJ5anNQRG04eTl0M0gzZFo0UU00Ml9PV3REdWEwZW94amlsdTUxM1lmemxXQnBBbkdyWkhCZWI1dDBKUXNtVE0xbDhpTUlqRQ?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "권태사회·저장인류…새해 소비 트렌드 - https://www.yonhapmidas.com/",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUXczNUpBTFJQNF9iTXNJZDQwMzlyZjdXMXhTdjV5WDZuWGsydFZGQXRGZUJCRmNuejE0dmRaMmdTNWJWekVnVWxYU3ZzVFh6T1pHMzNqYnFhTTVZYXBmV2JCSjV2cU9RdVhtbUhB?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "내년 팝업 운영 트렌드는 이렇게 될 것! 박람회·팝업 400개 가본 마케터의 실전 노하우 - 캐릿 Careet",
-    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1LeC1EajBabWR0Si1IUzFQU0RoUzBadDdmWmZsNHY1XzFoRmJHMFRlam9HMFRwUUNzdE56ZDVmcTg?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "코리아넷뉴스 - 외국인들의 한국여행 소비 트렌드 분석 - 문화체육관광부 한국문화원",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZnJDWHNScFpua0IycTFBMFFHdE4xTzhTMF81T1J4LVZfay1DQWxHTEhudm9sLWVQbGc4NEVCSmNqa2NjNjNNbE1HMGZiVDl5UG9jOVFmREItOVZUcUFJS2lTRm9zVVgwWUFZSERmUHJaMDBjRWEtY1BVUnlPQ3NiWWN4bENraExtSmxKYXBfek9nc1dnTkp4M25jVlg2R3VvME8xclRQMDRPXzlzLUtFeVZLRm5XdDNBS1hUSm1pc0kwczN4MlMtdDFYYklwOHFtRWk2cUNlX0RLWXJNRDZ0Q1RkMjZhWUI1Vy03dTFBZEFZTGxNOEE?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "2027 넥스트 빅 트렌드 - 포브스코리아",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6Q2sxOGU1dXRFZnJGMnZVSG9laWMxQm5SR2x2SWV6Ty1aazRIYi1OOHBUYWlyUFN3MndPQnotV3I4SVVMWFBGd3lhYkhBX0JwVnVsMjhLdERfbUdkZWg4dHRNMnNJM095Q3h5cHhOZVFrUQ?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "글로벌 트렌드 휩쓴 아일릿 인기, 2026년 유튜브 연말 결산서 증명···美·佛 등 총 5개국 유튜브 인기 주제... - 스포츠경향",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YdERCWkl1UWZsWUgta0lOREN6WGVOYW51V2lvS0taNnZFeERScVBSOTlZZ3BFNElFYW1MVlBJTXdJT3F0TlhfVFNmSGFuUkxqcTZzX2g0cVZwVjUwb1HSAWNBVV95cUxOX0tlallTZUVqaU44c2lJcEIxeXhLQk5TYlJnYzk3djVwSm5RYU1JVURkNDFXc3dpMFZlWkVJMHUzODZYdmdEaldjSm5wUGM4RlE5dGRXOXI0NDZyaC1YWS1teGM?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "동남아 카페, 다양한 트렌드로 진화 - 뉴스비전e",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95cndFX19MVEhJbHJ4dFY1X2RsaWpnSF9ISDJYSjJ0ZzM4Tk9zUi0xcGFwaUVKVXhQa1hadlRWRV91N1psMXlTMG5JWGVzcVNQX2RZTk5HSlNhbWRsdllyLVlvenZMQQ?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "치과 역량 강화 꿀팁 부산 개원가 큰 호응 - 치의신보",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nc2xnTlpQeVIzQTNiNy1nTE1rMUV2NnNCQzNJSEQ4ODEzVzB0QzE3U0tMLXVuYnVHRU9GSjVxaGRTTXJLVXNnNGRlZ2NzazRaaEJNVUFLcVpYSFU1QTJJbU5KZExGYmg2?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "부킹닷컴, 여행 트렌드 만끽 아태 여행지 5선 공개 - 트래블데일리",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nTS1udGtLQTRydXhzZTk5ZFlyV1E0c2w5MHhISGJUb1ZSaGI4NG9uQlpzcUNUYVdXZDRHUlBWXzVCY0dZUW45ZmZGOUk3X0JObnZCcHFHeU12WkIwYmw3bEhlMkF4TVd0TFhZVFZuY1k?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[제약·바이오 트렌드] 동국제약, ‘2026 올리브영 어워즈’ 트렌드·글로벌 부문 선정 外 - 베이비뉴스",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCaTEzQzg4eVAwNHdTYWQxQzhiZ0U4cTNic09HQTY5WU4zX3g3R0M1N3Zja2JIQWs5eEQzMWRpa3c1RUwyUjNxOVBUWGVXcUdER0dZSTdNODZJR0ZfdGVSdTZZN1RZY3dRNG9zNg?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "대구 중구, 「트렌드코리아 2027」 특강 실시 - 시사뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCdUtJM2ppOXhnaGpOeFhZMWMtSmZnYzdLZ1d5aTFfd0MwOFJTLVFLM3UzemJ6N2hzQjVjTHBpVTl3VEwxSW5LRHkyNUtXVi1hb0VMYjhaNm5KaVBNbjhOeE5VNA?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "야구 원정부터 AI 여행까지… 2027년 주목할 관광 트렌드 7가지 - https://www.d-art.co.kr/",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XS0x0M1hSM3ZhbUUxYzJSRHdDOHdrWTJRRnRNdlRJNnRSdEJJcWNoRXo3ZG8yRk1neDlVOG14R0paZnFLYjZGQTdjQkZZLV9vRVQta21YSW02aVpnakJRVzZtRjJlUmM?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "\"이창동 감독님, 제발\" 한국어 하더니 90도 인사…美 여배우 화제 - 머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13c0kwZzlhRlVuYXowYlRpMWFlR0FKMEVETWF5aEJwZmY2aWprN0R3UnRqb1JqQnFZRlFCazN2anRTMndNV0FZclBmZkVLeEFrN0I3cEhkWVNyT3ZELVE5bk1nS1BnTWd2MVhkMzhQV2Y2d3fSAXhBVV95cUxOMFBDYTItdThvMFpQNzl5ZllKN1JYdHo5V0JlRHVRV0JtVFppZU04c25HXzJZMW5KQV8xc0dmQW9PSjdnVm05THhnYWQxZmRLaVo1ci1sajdjMWtOTHdiVXZHQWVKSGJqZHZNZnF6NEVnZmIxTVJsbFU?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[글로벌 트렌드] 지구온난화에 엘니뇨 발생 가능성 6배 높아져…강도도 강해졌다 - 데일리e뉴스",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LYjBWcnUzM2lfNXljbE1MbWtaV3hBak5TWTU5LWFOZ18tZTFkZTVsbDVOTG5zd1dlTFFvaWFDZldidjdiQXg0TV9jLU5UZ0VQdFN4RlpCTUx6ek1JeXZQMElyMUpjUjJ2cWR3WVNNYw?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[푸드·다이닝 트렌드] 베지어트, 2026 올리브영 어워즈 베러웰니스 부문 수상 外 - 베이비뉴스",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IZTJkd0plSEhGSnF3TmlhSXd2QXNDdzIwaG90bk55MDIxdU1rczBjRmJkMU1nYVpYSUxfOFFCdDB2MmpHY1JIUFFQLVJJaXBKeVFMZTZ6YkFjY244YmUxTmZTcEdDc1dBOWttaA?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "알면 돈 되는 금융꿀팁 - https://www.yonhapmidas.com/",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2Qm5fTFVTOTBidW42S1dPZ2dWV2s5bWcwVTczb21DTjVfdGRNWE1qYVlLN05LdVo3V2RwYmxoelZYcl9iR0RNTjQyTjh4eG5EMklweHpaWHIxbV9rb1VlMWtSQUhhUkR1ZE53cXBR?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[푸드·다이닝 트렌드] 돌코리아, 국산 품종 ‘해금 골드키위’ 올해 첫 출하…겨울 제철 과일 선보여 外 - 베이비뉴스",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93MjEyckxDb3laMXF6cGpMQWdRZUVKbXBLcWE3TnZMbGxIVE05bGdiSkk0Q0UzNWFNeF81QjhnMkFObWREVjF3bUl2NW5sd05uclFQQVZyS3A5X09IUEpPVXdFeHZ0Y21qSUtlTQ?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "지그재그, 적극적 회복 추구하는 ‘밸런쉼’ 트렌드에 관련 상품 수요↑ - 글로벌이코노믹",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNclJhNzNFRGVMUkpHdElQUXcxWkR2cHRuSnFuMVRtNTR0MXQtMjh3ZjBnWU02cmpYanFpbTRIOHVGTEgtbHRMNnl5SDh2dkIzcWZIczRpb3k4TnBZUGk2WXBzQmhZY0lOSUdPMExxZ3VURXJTd3BtRGw4TldlUzlPSG16UHNQLS1qcF9J?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[화제] 8년 만에 다시 온 몽골 아이…길병원, 심장병 환자 4명 수술 - 간호사신문",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41ZjNSSVZPdXMtaUlJSmZrdGN5SHRnOWFiejB1SXZwQ1J0aUJSU2s1dzdLeTdzaEhjUXBkZ2FQbUE4ZWctUFIxRXd3SEo2eWJReE9HVXc4NUl5WXF2bWxXZGN3WWFWdmNyNS12NVd3?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[제약·바이오 트렌드] 녹십자수의약품, 학생들과 크리스마스 기부 챌린지…실험종료 비글 돕는다 外 - 베이비뉴스",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXdFdOMVFIQUxLekRQNDRiSHJTZVlEblRPSGt1VWZ6MTlWMDg0Q0I2OHZLTnFYdG90WEdtMDdXMVBHeGJSRVJiQkxrc3R6T3JJTVljODJQbk0wa0JUT3M3LU9idVNKcXVuM0FKSw?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "'데블스 플랜3' 3주 연속 TV-OTT 비드라마 화제성 1위…재재도 정상 - 뉴스1",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tUy04V0xCSXNLVDV3LWZOMUZTeThsa2NPNlhVYlZhQ05vMnFXZVQ4SEJwMTFhZ2dqMWhLUGlMelE2Y05jMVFkNlFfQVlMYUlSdXFpYXhfdGN1SUtQVDF0cA?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "지그재그, '밸런쉼' 트렌드 가습기·온풍기 거래액↑ - 주간한국",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uV0FYSl8tZDZOa3lIa09mSFFaTEVfVlNYblhKdHNKTE92LXJCck9RWkx6ZDFoZmF3TUJNeHNUZlNrc0tIVG92V1ltbGpsQjRmMDRQR2F3cVg5eTNZTjRLWjhCc1hDTER3RTdDMkwxSk3SAXRBVV95cUxPa2NVd3F3a0U4c1VQd09idGs1dVJtZFdpSUc4YVZQMUx3RTdkN3ZWMlo1Y3o5MnJnSlFaME1GQVZETzk3QXdNSzFzVHMtVGIzdU5ORFNhSkRqRFdqd2FIeFVTN1U0WWhZbUpXYlIzN1NLS2w4VQ?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[유통 트렌드] 삼립 피그인더가든, '홈파티 리스 샐러드' 출시...外 - 데일리e뉴스",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNRjJvMmhQd3hacGxKZ2N5LUNFWTVkMmlFTEMxTEVhdjRYVUx1UXpEMWpEYU94dkxYYm5CR19PR0FGdi1RRTJ0TEt6VG4wdlV0OTlpWXlYakUwQURtZmpDczlRdHVoY0hPOGRxMzdUWQ?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "김해공예창작지원센터, '공예트렌드페어'서 두 도예가 찻자리 선보여 - 영남매일",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92RVRSR2dfd0ttQU0yLTVUeWlRbnBUdjJlcUxtREYwM0xCYmJxMi1iVlN2V0ZZa0NkOXlHdUpoM1NhcTUzMWNoajZjemNzMGlBNzAtNDBUMDAweTdUajVzZkNyYWZQLW8?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[문화트렌드] CJ문화재단, 설립 20주년 기념 '스토리업 쇼츠 특별전' 개최 外 - 베이비뉴스",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82Vnk2bFhXUzFLaHNEOWFSbE9zTmZYckNLNERVWE5sTnBGU0t0NzhRUFJPVDJXSzI2MVlOVjlUQk0weWNERjFRYmZOWUZ0RFd5RmJKdDl5dE9jb3dMM290UDg1LUM4RGVUX2lyag?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "[차이나 트렌드] 공연은 끝나도 소비는 계속된다...中 '티켓 경제'의 힘 - 동방일보",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VWjJBRkxNYS1rTXBGQUZ1ZG9VaW44VG5Za0toeTEwZUVvZDhKVTQxRWJGZ3NhQWpUb3lSdC1kekk4dEs0OFNoeWJkOVRJY1pfVUxJZ1hkVkNGdm51MGVPYWtUZGN6bTRfblRwOFhzSTJXOWs?oc=5",
-    "category": "6. 기타 소식",
-    "date": "2026-12-02"
   }
 ]
